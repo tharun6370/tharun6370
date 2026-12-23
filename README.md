@@ -1,57 +1,34 @@
-# Tharun M
+<div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/tharun6370/)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=flat&logo=github)](https://github.com/tharun6370/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-View-green?style=flat&logo=about.me)](https://tharun6370.github.io/my_portfolio)
-[![Email](https://img.shields.io/badge/Email-tharun6370@gmail.com-red?style=flat&logo=gmail)](mailto:tharun6370@gmail.com)
+# Hi, I'm Tharun M 👋
 
-B.Tech Artificial Intelligence & Data Science student specializing in Generative AI, RAG architectures, and data manipulation.Proven track record in building cloud-based AI applications (Google Cloud Vertex AI, Gemini API) and automating intelligent workflows.
+**AI & Data Science Undergrad · Building Generative AI, RAG Agents & AI Security Tools**
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/tharun6370)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:tharun6370@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white)](https://github.com/tharun6370/my_portfolio)
 
-## 🛠️ Technical & Strategic Skills
+</div>
 
-* **AI & Machine Learning:** Generative AI, Retrieval-Augmented Generation (RAG), Semantic Search, NLP, Random Forest
-* **Programming & Tools:** Python, Java, SQL, Git, Streamlit, LangChain, React, GitHub Actions
-* **Libraries & Platforms:** Pandas, NumPy, Scikit-Learn, TensorFlow, PyTorch, Google Cloud Vertex AI, Gemini API
-* **Core Competencies:** AI Strategy & Prototyping, Automated Vulnerability Auditing, Feature Engineering, User Intent Extraction
+I'm a B.Tech Artificial Intelligence & Data Science student at **V.S.B. Engineering College** (Class of 2028) focused on **RAG architectures**, **agentic workflows**, and **privacy-first security automation**.
 
----
+### Featured Projects
 
-## 💼 Professional Experience
+| Project | What It Does | Tech Stack |
+| :--- | :--- | :--- |
+| [**AuditArmor-AI**](https://github.com/tharun6370/AuditArmor-AI) | Privacy-first audit automation platform for legal and financial compliance running on local infrastructure | Python · AI Security · CI/CD |
+| [**Superbot RAG Agent**](https://github.com/tharun6370/superbot-rag-agent) | Universal RAG + web-search agent for grounded multi-step question answering | Python · LangGraph · Gemini |
+| [**Sentinel Protocol**](https://github.com/tharun6370/sentinel-protocol) | AI-powered DeFi defense dashboard for threat detection and proactive scam mitigation | Next.js · Solidity · NLP |
+| [**My Portfolio**](https://github.com/tharun6370/my_portfolio) | Personal developer portfolio highlighting AI, ML, and full-stack builds | TypeScript · React |
 
-### Infosys Springboard Virtual Internship 6.0 | AI Intern
-*Dec 2025 – Jan 2026*
-* Built and deployed end-to-end Machine Learning pipelines aligned with enterprise reliability and security standards.
-* **Phishing Detection System:** Engineered a Random Forest model analyzing malicious URLs, achieving 94% accuracy across high-volume datasets.
-* Developed a real-time Streamlit and React interface to streamline URL scanning and lower response latency.
-* Refined dataset features and evaluated key model metrics to reduce false positives in threat classification.
+### Experience
 
----
+* **AI Stack Intern — Infosys Springboard Virtual Internship 6.0** *(Dec 2025 – Jan 2026)*
+  * Engineered a Random Forest **Phishing URL Detection System** achieving **94% accuracy** across high-volume datasets.
+  * Built a real-time **Streamlit & React** scanning interface and tuned features to reduce false positives.
 
-## 🚀 Projects
+### Tech Stack
 
-### AuditArmor-AI
-* **Tech Stack:** Python, AI Security, CI/CD Workflows
-* Architected an AI security system automating vulnerability detection and streamlining code compliance checkups.
-* Integrated automated CI/CD pipeline runs for continuous code analysis and real-time security reporting.
-
-### Multimodal Generative AI Travel Assistant
-* **Tech Stack:** Python, Vertex AI, Gemini Pro, Streamlit, LangChain
-* Built a conversational assistant processing text, images, and documents to generate dynamic personalized travel plans.
-* Designed structured prompt engineering pipelines and managed context windows for precise schema extraction.
-* Converted visual tokens into structured JSON outputs to fuel downstream decision-making logic.
-
-### Sentinel Protocol
-* **Tech Stack:** Web3 Security, AI Threat Detection
-* Developed an AI security concept focused on threat detection and proactive scam mitigation across decentralized networks[cite: 1].
-
----
-
-## 🎓 Education
-
-**V.S.B. Engineering College** | Karur, Tamil Nadu
-* **Degree:** B.Tech in Artificial Intelligence & Data Science
-* **Expected Graduation:** May 2028
-* **CGPA:** 8.09 / 10.0
-* **Relevant Coursework:** Machine Learning, Deep Learning, NLP, Generative AI, DBMS, Data Structures & Algorithms
+* **AI & ML:** Generative AI · RAG · LangChain · LangGraph · Gemini API · Google Cloud Vertex AI · PyTorch · TensorFlow · Scikit-Learn
+* **Languages & Frameworks:** Python · TypeScript · JavaScript · Java · SQL · React · Next.js · Solidity · Streamlit
+* **Data & Tooling:** Pandas · NumPy · Git · GitHub Actions
